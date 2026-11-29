@@ -14,4 +14,4 @@ This is Unordered list;
             $('#rnd-act-btn').attr('disabled', false);';
 
 ```
-[this is link](http://github.com)
+[This is link.](http://github.com)
