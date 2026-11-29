@@ -9,7 +9,8 @@ This is Unordered list;
 
 ```javascript.
 
-Code: 'error: function(xhr){
+
+Code = 'error: function(xhr){
             console.log(xhr.statusText);
             $('#rnd-act-btn').attr('disabled', false);';
 
